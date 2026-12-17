@@ -1,0 +1,12 @@
+# Compiled binaries
+bin/
+*.exe
+*.o
+*.obj
+
+# Runtime user progress data
+data/
+
+# OS / Editor temp files
+.DS_Store
+Thumbs.db
