@@ -9,18 +9,37 @@
 
 ---
 
-## Download APK
+## Try Flooda (Android APK & Localhost Preview)
+
+You can run and verify **Flooda** in two ways:
+
+### 1. Download Android App (`.apk`)
 
 - **Latest Release:** [Download Flooda-v1.0.0.apk](https://github.com/METRONIQ6/Flooda/releases/download/v1.0.0/Flooda-v1.0.0.apk)
 - **Version:** `v1.0.0` (`1.0.0+1`)
 - **Minimum Supported Android Version:** Android 7.0 (API 24) and above
 
-### Android Installation Instructions
-
 1. Download `Flooda-v1.0.0.apk` from the [GitHub Releases](https://github.com/METRONIQ6/Flooda/releases/tag/v1.0.0) page on your Android device.
 2. Tap the downloaded `.apk` file.
 3. If prompted, enable **Install unknown apps** for your browser or file manager.
 4. Tap **Install** and open **Flooda**.
+
+### 2. Run on Localhost (`http://localhost:8090/`)
+
+Preview the full mobile interface directly in your browser using the built-in C++17 WinSock2 server:
+
+```bat
+scripts\run_localhost.bat
+```
+
+Or compile and start manually with `g++`:
+
+```bash
+g++ -std=c++17 -Wall -Wextra -Wpedantic -O2 -Ibackend/include backend/src/web_main.cpp backend/src/WebServer.cpp backend/src/FloodaData.cpp backend/src/TerminalUI.cpp backend/src/Storage.cpp backend/src/Features.cpp backend/src/FloodaNative.cpp -lws2_32 -o FloodaWeb.exe
+./FloodaWeb.exe
+```
+
+Then open **http://localhost:8090/** in your browser.
 
 ---
 
@@ -125,7 +144,8 @@ flutter test
 flutter build apk --release
 ```
 
-Detailed academic documentation, algorithms, and viva preparation notes are available in [docs/ACADEMIC_REPORT.md](docs/ACADEMIC_REPORT.md).
+Detailed academic documentation, algorithms, and viva preparation notes are available in [docs/ACADEMIC_REPORT.md](docs/ACADEMIC_REPORT.md).  
+The 20 key milestone prompts from start to finish are documented in [docs/PROMPT_JOURNEY.md](docs/PROMPT_JOURNEY.md).
 
 ---
 
