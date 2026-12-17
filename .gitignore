@@ -1,12 +1,46 @@
-# Compiled binaries
-bin/
+# Flutter / Dart build & tool caches
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+frontend/build/
+frontend/.dart_tool/
+frontend/.idea/
+frontend/*.iml
+frontend/android/.gradle/
+frontend/android/app/build/
+frontend/android/local.properties
+frontend/android/*.iml
+
+# Gradle & CMake caches
+.gradle/
+**/build/
+**/.cxx/
+
+# Compiled binaries & libraries
 *.exe
+*.dll
+*.so
 *.o
 *.obj
+*.apk
+release/*.apk
+release/*.sha256
 
-# Runtime user progress data
+# Private user data & runtime files
 data/
+*.txt.bak
 
-# OS / Editor temp files
+# Secrets, signing keys, and environment files
+.env
+.env.*
+*.jks
+*.keystore
+key.properties
+*credentials*.json
+*secret*
+
+# Logs & OS files
+*.log
 .DS_Store
 Thumbs.db
